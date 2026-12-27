@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pharos, остров воспоминаний</title>
+<meta name="claude:search" content="A gamified 3D diary in Russian and English: a small island with a working lighthouse, where each written memory changes the place, time of day and weather around it. The person writes memories, guides Nuni the albatross, opens bottles with questions, clears fog to reach new islets and looks at memories as constellations. Painterly 3D scenery with sea, sky and cream panels. A memory journal, virtual island, cozy game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="pharos.css">
+</head>
+<body>
+<canvas id="c" aria-label="Pharos"></canvas>
+<div id="stars" hidden></div>
+<header id="top" hidden>
+  <div class="brand"><b>Pharos</b><div id="light"><i></i></div><span id="lightT"></span></div>
+  <nav><button id="bQuest" class="round"></button><button id="bLang" class="round"></button><button id="bSet" class="round"></button></nav>
+</header>
+<div id="demoBar" hidden><span></span><button></button></div>
+<button id="back" hidden></button>
+<div id="nuni" hidden><button id="nuniB"><img alt="Нуни" src="nuni/happy.webp"></button><div id="say" role="status"><p></p><div></div></div></div>
+<footer id="dock" hidden><button id="bBook"></button><button id="bWrite"></button><button id="bSky"></button></footer>
+<aside id="sheet" aria-hidden="true"><div id="body"></div></aside>
+<section id="splash"><div><img alt="Нуни" src="nuni/stand.webp"><h1>Pharos</h1><p id="tag">Остров, который помнит</p><div id="load"><i></i></div><p id="loadT">Зажигаем маяк</p><div id="go" hidden><button id="goB"></button><button id="goD" class="text"></button><button id="goL" class="text"></button></div></div></section>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/analyzer.js"></script>
+<script src="js/store.js"></script>
+<script src="js/world.js"></script>
+<script src="js/props.js"></script>
+<script src="js/ships.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
